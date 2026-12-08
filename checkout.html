@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="Demo checkout | Thanya">إتمام الطلب التجريبي | ثَنْية</title>
+<meta name="theme-color" content="#24070f">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="checkout.js"></script>
+</head>
+<body class="inner">
+<main id="main" class="page">
+  <div class="head">
+    <h1 data-en="Demo checkout">إتمام الطلب (تجريبي)</h1>
+    <p data-en="This page shows the steps only. It asks for no name, address or card, and sends nothing.">هذه الصفحة تعرض الخطوات فقط: لا تطلب اسمًا ولا عنوانًا ولا بطاقة، ولا ترسل شيئًا.</p>
+  </div>
+
+  <div class="empty" id="empty" hidden>
+    <p data-en="Your bag is empty.">حقيبتكِ فارغة.</p>
+    <a class="btn dark" href="shop.html" data-en="See the collection">تصفّحي المجموعة</a>
+  </div>
+
+  <form class="checkout" id="checkout">
+    <div class="steps">
+      <fieldset>
+        <legend data-en="1. City">1. المدينة</legend>
+        <select id="city" aria-label="المدينة" data-en-label="City"></select>
+      </fieldset>
+      <fieldset>
+        <legend data-en="2. Delivery">2. الشحن</legend>
+        <div class="options" id="delivery"></div>
+      </fieldset>
+      <fieldset>
+        <legend data-en="3. Payment">3. الدفع</legend>
+        <div class="options">
+          <label><input type="radio" name="pay" value="card" checked> <span data-en="Card (demo)">بطاقة (تجريبي)</span></label>
+          <label><input type="radio" name="pay" value="later"> <span data-en="Instalments (demo)">تقسيط (تجريبي)</span></label>
+          <label><input type="radio" name="pay" value="cash"> <span data-en="Cash on delivery (demo)">الدفع عند الاستلام (تجريبي)</span></label>
+        </div>
+        <p class="fine" data-en="A real store would open a licensed payment gateway here.">في متجر حقيقي تُفتح هنا بوابة دفع مرخّصة.</p>
+      </fieldset>
+    </div>
+    <aside class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title" data-en="Your order">طلبكِ</h2>
+      <ul id="lines"></ul>
+      <p><span data-en="Pieces">القطع</span><output id="subtotal"></output></p>
+      <p><span data-en="Delivery">الشحن</span><output id="fee"></output></p>
+      <p class="grand"><span data-en="Total">الإجمالي</span><output id="total"></output></p>
+      <button class="btn dark" data-en="Finish the demo">أنهي العرض التجريبي</button>
+      <p class="done" id="done" role="status"></p>
+    </aside>
+  </form>
+</main>
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

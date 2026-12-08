@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="Thanya | Gulf abayas, detail in every fold">ثَنْية | عبايات خليجية بتفاصيل في كل طيّة</title>
+<meta name="description" content="متجر عبايات تجريبي: مجموعة خليجية بخامات مختارة، وبطاقة تصميم لكل قطعة، وتجربة الألوان على الصورة.">
+<meta name="theme-color" content="#24070f">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="img/hero.webp">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<main id="main">
+<section class="hero" id="hero">
+  <div class="pin">
+    <div class="scene is-photo" id="s1"><img src="img/hero.webp" width="1376" height="768" alt="عارضة بعباية بشت عنّابية بحاشية زري ذهبية" data-en-alt="A model in a burgundy bisht abaya with a gold zari border"></div>
+    <div class="scene is-photo pleats" id="s2"><img src="img/back.webp" width="1376" height="768" alt="العباية العنّابية من الخلف وهي تنسدل" data-en-alt="The burgundy abaya from behind, in motion"></div>
+    <div class="scene pleats" id="s3"><img src="img/zari.webp" width="1376" height="768" alt="لقطة قريبة لحاشية الزري الذهبية على الكريب العنّابي" data-en-alt="Close-up of the gold zari border on burgundy crepe"></div>
+    <div class="scene pleats" id="s4"><div class="ring-space"><div class="ring" id="ring"></div></div></div>
+
+    <p class="giant kufi" aria-hidden="true" data-en="THANYA">ثنية</p>
+
+    <div class="captions">
+      <div class="cap is-on">
+        <h1 data-en="Detail in every fold">تفاصيل في كل طيّة</h1>
+        <p data-en="Gulf abayas in chosen fabrics, finished by hand-inspired detail.">عبايات خليجية بخامات مختارة ولمسات تُشبه عمل اليد.</p>
+      </div>
+      <div class="cap">
+        <h2 data-en="A drape that walks with you">انسدال يمشي معكِ</h2>
+        <p data-en="A bisht cut, wide butterfly sleeves, and crepe that falls heavy.">قصّة بشت وأكمام فراشة واسعة وكريب ثقيل الانسدال.</p>
+      </div>
+      <div class="cap">
+        <h2 data-en="Zari, thread by thread">زريّ خيطًا خيطًا</h2>
+        <p data-en="Golden borders with motifs inspired by Sadu weaving.">حواشٍ ذهبية بنقوش مستوحاة من نسيج السدو.</p>
+      </div>
+      <div class="cap">
+        <h2 data-en="A piece for every occasion">لكل مناسبة قطعة</h2>
+        <p data-en="Scroll to turn the collection, then pick one.">مرّري لتدور المجموعة، ثم اختاري قطعتكِ.</p>
+      </div>
+    </div>
+    <div class="hero-actions"><a class="btn" href="#collection" data-en="Shop the collection">تسوّقي المجموعة</a></div>
+    <p class="scroll-cue" aria-hidden="true" data-en="Scroll">مرّري</p>
+  </div>
+</section>
+
+<section class="collection" id="collection" aria-labelledby="collection-title">
+  <div class="head">
+    <h2 id="collection-title" data-en="The collection">المجموعة</h2>
+    <p data-en="Six pieces, from daytime linen to the evening bisht. Open any piece to see its design sheet.">ست قطع من لينن النهار إلى بشت السهرة. افتحي أي قطعة لتري بطاقة تصميمها.</p>
+  </div>
+  <ul class="grid" id="products"></ul>
+</section>
+
+<section class="studio-sec" id="studio" aria-labelledby="studio-title">
+  <div class="stage"><canvas id="tint" width="896" height="1200" role="img" aria-label="العباية باللون الذي تختارينه" data-en-label="The abaya in the colour you choose"></canvas></div>
+  <div class="studio-copy">
+    <h2 id="studio-title" data-en="Try the colour on the piece">جرّبي اللون على القطعة</h2>
+    <p data-en="The Emerald abaya in the shades most asked for. The embroidery stays gold.">عباية «زمرّد» بالدرجات الأكثر طلبًا، ويبقى التطريز ذهبيًا.</p>
+    <fieldset><legend><span data-en="Colour">اللون</span> <b id="tint-name"></b></legend><div class="dots" id="tint-colors"></div></fieldset>
+    <fieldset><legend data-en="Size (length in inches)">المقاس (الطول بالإنش)</legend><div class="chips" id="tint-sizes"></div></fieldset>
+    <div class="total">
+      <p><span data-en="Demo price">سعر توضيحي</span><output id="tint-price"></output></p>
+      <button type="button" class="btn" id="tint-add" data-en="Add to bag">أضيفي للحقيبة</button>
+    </div>
+    <p class="note" data-en="Colours on screen are approximate; a real store would offer fabric samples.">ألوان الشاشة تقريبية، وفي متجر حقيقي تُعرض عيّنات القماش.</p>
+  </div>
+</section>
+
+<section class="fit" id="fit" aria-labelledby="fit-title">
+  <div class="fit-copy">
+    <h2 id="fit-title" data-en="Your size from your height">مقاسكِ من طولكِ</h2>
+    <p data-en="Abayas are sized by length. Move the slider for an approximate size.">العباية تُقاس بطولها. حرّكي المؤشر لتعرفي المقاس التقريبي.</p>
+    <label for="height"><span data-en="Your height">طولكِ</span> <output id="height-out"></output></label>
+    <input type="range" id="height" min="148" max="180" value="163" step="1">
+    <label class="check"><input type="checkbox" id="heels"> <span data-en="I will wear it with heels">ألبسها مع كعب</span></label>
+    <p class="note" data-en="An estimate only. The cut and your preference can change it.">تقدير فقط، وقد يتغير حسب القصّة وتفضيلكِ.</p>
+  </div>
+  <div class="fit-result" aria-live="polite">
+    <p data-en="Approximate size">المقاس التقريبي</p>
+    <output id="size"></output>
+    <p id="size-cm"></p>
+    <button type="button" class="btn ghost" id="apply-size" data-en="Use this size">اعتمدي هذا المقاس</button>
+  </div>
+</section>
+
+<section class="fabrics" id="fabrics" aria-labelledby="fabrics-title">
+  <div class="head">
+    <h2 id="fabrics-title" data-en="Fabrics">الخامات</h2>
+    <p data-en="What an abaya feels like on a Gulf day is decided by its cloth.">راحة العباية في يومكِ الخليجي يقرّرها القماش.</p>
+  </div>
+  <ul class="swatches" id="swatches"></ul>
+</section>
+</main>
+
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

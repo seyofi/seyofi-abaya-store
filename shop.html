@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-en="The collection | Thanya">المجموعة | ثَنْية</title>
+<meta name="theme-color" content="#24070f">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="shop.js"></script>
+</head>
+<body class="inner">
+<main id="main" class="page">
+  <div class="head">
+    <h1 data-en="The collection">المجموعة</h1>
+    <p data-en="Filter by occasion, cloth or colour. Prices are samples.">صفّي حسب المناسبة أو الخامة أو اللون. الأسعار توضيحية.</p>
+  </div>
+  <div class="filters">
+    <fieldset><legend data-en="Occasion">المناسبة</legend><div class="chips" id="f-group"></div></fieldset>
+    <fieldset><legend data-en="Fabric">الخامة</legend><div class="chips" id="f-fabric"></div></fieldset>
+    <fieldset><legend data-en="Colour">اللون</legend><div class="dots" id="f-colour"></div></fieldset>
+    <div class="filter-end">
+      <label for="sort" data-en="Sort">الترتيب</label>
+      <select id="sort">
+        <option value="" data-en="As curated">ترتيب المجموعة</option>
+        <option value="low" data-en="Price: low to high">السعر: من الأقل</option>
+        <option value="high" data-en="Price: high to low">السعر: من الأعلى</option>
+      </select>
+      <label class="check"><input type="checkbox" id="only-fav"> <span data-en="Favourites only">المفضلة فقط</span></label>
+    </div>
+  </div>
+  <p class="count" id="count" role="status"></p>
+  <ul class="grid" id="products"></ul>
+  <div class="empty" id="empty" hidden>
+    <p data-en="No piece matches these choices.">لا توجد قطعة تطابق هذه الاختيارات.</p>
+    <button type="button" class="btn dark" id="reset" data-en="Clear filters">امسحي التصفية</button>
+  </div>
+</main>
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>

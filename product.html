@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ثَنْية</title>
+<meta name="theme-color" content="#24070f">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="product.js"></script>
+</head>
+<body class="inner">
+<main id="main" class="page">
+  <p class="crumb"><a href="shop.html" data-en="The collection">المجموعة</a></p>
+
+  <div class="product" id="product">
+    <div class="gallery">
+      <div class="viewer" id="viewer" role="img"></div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+    <div class="info">
+      <p class="tag" id="occasion"></p>
+      <h1 id="name"></h1>
+      <p class="price" id="price"></p>
+      <p id="text"></p>
+      <h2 data-en="Palette">ألوان القطعة</h2>
+      <div class="palette" id="palette"></div>
+      <h2 data-en="Fabric and care">الخامة والعناية</h2>
+      <div class="cloth"><img id="fabric-img" alt="" width="96" height="96"><p id="care"></p></div>
+      <h2 data-en="Size (length in inches)">المقاس (الطول بالإنش)</h2>
+      <div class="chips" id="sizes"></div>
+      <p><a href="info.html#sizes" data-en="Which size is mine?">ما مقاسي؟</a></p>
+      <div class="buy">
+        <button type="button" class="btn dark" id="add" data-en="Add to bag">أضيفي للحقيبة</button>
+        <span id="fav-slot"></span>
+      </div>
+      <p class="fine"><span data-en="Sample delivery: 3 to 5 days.">شحن توضيحي: من 3 إلى 5 أيام.</span> <a href="info.html#shipping" data-en="Delivery and returns">الشحن والاستبدال</a></p>
+      <p class="fine" id="tint-link" hidden><a href="index.html#studio" data-en="Try this piece in other colours">جرّبي هذه القطعة بألوان أخرى</a></p>
+    </div>
+  </div>
+
+  <section class="related" id="related-sec" aria-labelledby="related-title">
+    <h2 id="related-title" data-en="You may also like">قد يعجبكِ أيضًا</h2>
+    <ul class="grid" id="related"></ul>
+  </section>
+
+  <div class="empty" id="missing" hidden>
+    <h1 data-en="This piece is not in the collection">هذه القطعة غير موجودة في المجموعة</h1>
+    <a class="btn dark" href="shop.html" data-en="See the collection">تصفّحي المجموعة</a>
+  </div>
+</main>
+<noscript><p class="noscript">يحتاج المتجر إلى JavaScript.</p></noscript>
+</body>
+</html>
